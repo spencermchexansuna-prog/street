@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="从长沙市中心的商业街，到老城小巷和湘江岸边，按街区浏览星城街志。">
+  <title>街区索引 · 星城街志</title>
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="nav">
+    <a class="wordmark" href="index.html">星城街志</a>
+    <nav aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a aria-current="page" href="districts.html" data-preview="districts">街区索引</a>
+      <a href="journal.html" data-preview="journal">街头志</a>
+      <a href="gallery.html" data-preview="gallery">街区画廊</a>
+    </nav>
+    <a class="nav-index" href="journal.html">按主题阅读</a>
+  </header>
+  <main>
+    <section class="page-intro wrap" aria-labelledby="district-title">
+      <p class="mono">CHANGSHA / DISTRICT INDEX</p>
+      <div><h1 id="district-title">街区索引</h1><p>从车流穿过的街口，到江风吹进来的地方。选一条街，看看沿途有什么值得留意。</p></div>
+    </section>
+
+    <section class="collection wrap" data-collection aria-label="长沙街区">
+      <aside class="collection-rail">
+        <h2>街区分类</h2>
+        <div class="filter-controls" role="group" aria-label="按街区类型筛选" data-filter-controls hidden>
+          <button type="button" data-filter="all" aria-pressed="true">全部街区</button>
+          <button type="button" data-filter="city" aria-pressed="false">商圈与步行街</button>
+          <button type="button" data-filter="lane" aria-pressed="false">老城街巷</button>
+          <button type="button" data-filter="river" aria-pressed="false">湘江沿岸</button>
+        </div>
+        <label class="search-field" data-search-field hidden>查找街区
+          <input type="search" placeholder="例如：太平街" data-search>
+        </label>
+      </aside>
+      <div>
+        <p class="result-count mono" role="status" data-result-count hidden></p>
+        <div class="district-grid" data-grid>
+          <article class="place-card" data-item data-category="city" id="wuyi-square">
+            <a href="index.html#wuyi"><img src="assets/wuyi-wide.jpg" alt="俯瞰五一商圈的路口与夜间车流"></a>
+            <p class="mono place-type">商圈与步行街</p>
+            <h3><a href="index.html#wuyi">五一广场</a></h3>
+            <p>从地铁口到国金中心，商场屏幕、车流与人群挤进同一个街口。站一会儿，看看人们从哪里来，又往哪个方向走。</p>
+            <a class="text-link" href="index.html#wuyi">看五一夜景</a>
+          </article>
+          <article class="place-card" data-item data-category="lane" id="chaozong-street">
+            <a href="index.html#chaozong"><img src="assets/chao-bricks.png" alt="潮宗街的红砖建筑和街区标识"></a>
+            <p class="mono place-type">老城街巷</p>
+            <h3><a href="index.html#chaozong">潮宗街</a></h3>
+            <p>从主街的麻石路拐进支巷，红砖墙、店招和小院逐渐进入视野。走慢一点，才容易发现并排开着的老铺和新店。</p>
+            <a class="text-link" href="index.html#chaozong">看潮宗街影像</a>
+          </article>
+          <article class="place-card" data-item data-category="lane" id="taiping-street">
+            <a href="journal.html#signs"><img src="assets/taiping-night.jpg" alt="夜色里的太平街店铺和游客" loading="lazy"></a>
+            <p class="mono place-type">老城街巷</p>
+            <h3><a href="journal.html#signs">太平街</a></h3>
+            <p>青瓦屋檐下面，门头一间接一间。白天看木门、店铺和摊位，入夜后再看灯牌怎样把同一条街照出另一番样子。</p>
+            <a class="text-link" href="journal.html#signs">读太平街的招牌</a>
+          </article>
+          <article class="place-card" data-item data-category="city" id="huangxing-road">
+            <a href="index.html#wuyi-gallery"><img src="assets/huangxing-crossing.jpg" alt="黄兴南路步行街附近夜间过街的行人" loading="lazy"></a>
+            <p class="mono place-type">商圈与步行街</p>
+            <h3><a href="index.html#wuyi-gallery">黄兴南路</a></h3>
+            <p>从五一商圈往南走，视线慢慢落到橱窗、路牌和行人身上。街市的热闹，可以从一次过街、一次等人开始看。</p>
+            <a class="text-link" href="index.html#wuyi-gallery">看黄兴南路街拍</a>
+          </article>
+          <article class="place-card" data-item data-category="river" id="fishermans-wharf">
+            <a href="journal.html#river"><img src="assets/fishermans-wharf.jpg" alt="从上空看湘江边的渔人码头" loading="lazy"></a>
+            <p class="mono place-type">湘江沿岸</p>
+            <h3><a href="journal.html#river">渔人码头</a></h3>
+            <p>沿着湘江岸边走，步行的视野一下子开阔。这里适合把镜头从店门前转向江面，看看人们怎样在水边停留。</p>
+            <a class="text-link" href="journal.html#river">读湘江边的散步笔记</a>
+          </article>
+        </div>
+        <div class="empty-state" data-empty hidden>
+          <p>没有找到匹配的街区。</p>
+          <button class="text-link" type="button" data-reset>清除筛选</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-main">
+      <a class="wordmark" href="index.html">星城街志</a>
+      <a class="text-link" href="#top">回到顶部</a>
+    </div>
+    <div class="credits">
+      <p><a href="https://cs.rednet.cn/content/2022/09/19/11844153.html">五一商圈 · 新湖南，经红网刊载</a> / <a href="https://gov.rednet.cn/content/646942/97/15182195.html">潮宗街 · 红网</a> / <a href="https://hn.rednet.cn/content/646049/94/15887751.html">黄兴路 · 红网</a></p>
+      <p><a href="https://hn.rednet.cn/content/646840/63/14048127.html">太平街 · 刘汕摄 / 渔人码头 · 吴茜薇摄，人民网，经红网刊载</a></p>
+    </div>
+  </footer>
+</body>
+</html>
